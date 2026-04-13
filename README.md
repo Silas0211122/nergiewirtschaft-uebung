@@ -1,0 +1,1 @@
+# nergiewirtschaft-uebung
