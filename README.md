@@ -1,1 +1,1 @@
-# nergiewirtschaft-uebung
+# energiewirtschaft-uebung
